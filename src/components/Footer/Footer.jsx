@@ -64,12 +64,6 @@ export default function Footer() {
 
         <p className="footer__copyright">© Lees Lab 2026 - Todos los derechos reservados</p>
       </div>
-
-      <div className="footer__logo" aria-hidden="true">
-        <div className="footer__image">
-          <img src={logo} alt="" />
-        </div>
-      </div>
     </footer>
   );
 }
