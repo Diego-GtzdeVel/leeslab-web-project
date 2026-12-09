@@ -1,0 +1,20 @@
+.chip {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: var(--cold-grey);
+  font-family: var(--font-trebuchet);
+  font-size: var(--fs-button);
+  line-height: normal;
+  color: var(--slate);
+  white-space: nowrap;
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

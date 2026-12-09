@@ -1,0 +1,91 @@
+.specs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 64px var(--space-section);
+  background-color: var(--cold-grey-50);
+  font-family: var(--font-trebuchet);
+}
+
+.specs__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  text-align: center;
+}
+
+.specs__title {
+  font-weight: 700;
+  font-size: var(--fs-h2);
+  color: var(--lees-blue);
+}
+
+.specs__subtitle {
+  font-size: var(--fs-body-lg);
+  color: var(--slate);
+}
+
+/* Filas de 2 columnas; cada fila después de la primera lleva un divisor arriba */
+.specs__card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 64px;
+  width: 100%;
+  margin: 0;
+  padding: 16px 48px;
+  border-radius: var(--radius-card);
+  background-color: var(--white);
+}
+
+.specs__item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding-block: 32px;
+}
+
+.specs__item:nth-child(n + 3) {
+  border-top: 1px solid var(--cold-grey);
+}
+
+.specs__name {
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--lees-blue);
+}
+
+.specs__desc {
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--slate);
+}
+
+@media (max-width: 768px) {
+  .specs {
+    padding-block: 56px;
+  }
+
+  .specs__title {
+    font-size: 30px;
+  }
+
+  .specs__subtitle {
+    font-size: 20px;
+  }
+
+  .specs__card {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 8px 24px;
+  }
+
+  .specs__item {
+    padding-block: 24px;
+  }
+
+  .specs__item:nth-child(n + 2) {
+    border-top: 1px solid var(--cold-grey);
+  }
+}

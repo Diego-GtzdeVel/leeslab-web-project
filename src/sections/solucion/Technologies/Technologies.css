@@ -1,0 +1,155 @@
+.technologies {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 64px var(--space-section);
+  background-color: var(--white);
+  font-family: var(--font-trebuchet);
+}
+
+.technologies__heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  text-align: center;
+}
+
+.technologies__title {
+  font-weight: 700;
+  font-size: var(--fs-h2);
+  color: var(--lees-blue);
+}
+
+.technologies__subtitle {
+  font-size: var(--fs-body-lg);
+  color: var(--slate);
+}
+
+/* El borde y el radio van en el contenedor (las tablas no recortan sus esquinas) */
+.technologies__table-wrap {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--cold-grey);
+  border-radius: var(--radius-card);
+}
+
+.technologies__table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.technologies__th,
+.technologies__name,
+.technologies__cell {
+  padding: 24px 0 24px 32px;
+  vertical-align: top;
+}
+
+.technologies__th:last-child,
+.technologies__cell:last-child {
+  padding-right: 32px;
+}
+
+.technologies__head {
+  background-color: var(--lees-blue-contrast);
+}
+
+.technologies__th {
+  padding-block: 20px;
+  font-weight: 700;
+  font-size: var(--fs-body);
+  color: var(--white);
+}
+
+/* Anchos de columna de Figma: 360 + 32 / 380 + 32 / resto */
+.technologies__th:nth-child(1) {
+  width: 392px;
+}
+
+.technologies__th:nth-child(2) {
+  width: 412px;
+}
+
+.technologies__row:nth-child(even) {
+  background-color: var(--cold-grey-50);
+}
+
+.technologies__name {
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--lees-blue);
+}
+
+.technologies__cell {
+  font-size: var(--fs-body);
+  color: var(--slate);
+}
+
+@media (max-width: 1024px) {
+  .technologies__th:nth-child(1),
+  .technologies__th:nth-child(2) {
+    width: auto;
+  }
+}
+
+/* Celular: cada fila como tarjeta, con el encabezado de la columna sobre cada dato */
+@media (max-width: 768px) {
+  .technologies {
+    padding-block: 40px;
+  }
+
+  .technologies__title {
+    font-size: 30px;
+  }
+
+  .technologies__subtitle {
+    font-size: 20px;
+  }
+
+  .technologies__head {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .technologies__table,
+  .technologies__table tbody,
+  .technologies__row,
+  .technologies__name,
+  .technologies__cell {
+    display: block;
+  }
+
+  .technologies__row {
+    padding: 20px;
+  }
+
+  .technologies__name,
+  .technologies__cell,
+  .technologies__cell:last-child {
+    padding: 0;
+  }
+
+  .technologies__name {
+    margin-bottom: 12px;
+  }
+
+  .technologies__cell + .technologies__cell {
+    margin-top: 12px;
+  }
+
+  .technologies__cell::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 700;
+    font-size: var(--fs-button);
+    color: var(--lees-blue-contrast);
+  }
+}

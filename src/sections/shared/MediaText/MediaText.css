@@ -11,6 +11,10 @@
   flex-direction: row-reverse;
 }
 
+.media-text--grey {
+  background-color: var(--cold-grey-50);
+}
+
 .media-text__image {
   flex-shrink: 0;
   width: 550px;

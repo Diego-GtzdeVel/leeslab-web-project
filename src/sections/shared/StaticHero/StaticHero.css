@@ -24,6 +24,36 @@
   text-box: trim-both cap alphabetic;
 }
 
+/* Columna izquierda cuando hay enlace "Regresar": enlace arriba, título abajo */
+.static-hero__main {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.static-hero__back {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--font-trebuchet);
+  font-size: var(--fs-button);
+  color: var(--slate);
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+
+.static-hero__back:hover {
+  text-decoration: underline;
+}
+
+/* El SVG de Figma apunta a la derecha; se voltea como en el diseño */
+.static-hero__back-icon {
+  transform: rotate(180deg);
+}
+
 .static-hero__subheader {
   display: flex;
   flex-direction: column;
