@@ -4,10 +4,11 @@ import './Clients.css';
 const logos = import.meta.glob('/src/assets/clients/*.png', { eager: true, import: 'default' });
 const logo = (file) => logos[`/src/assets/clients/${file}.png`];
 
-// Orden y anchos tal como están en Figma (alto fijo: 110px)
+// Orden tal como está en Figma. Cada PNG ya es una celda de 220 × 110 con el logo
+// centrado y su margen, así que todos se ven del mismo peso.
 const ROWS = [
   [
-    { file: 'xcaret', name: 'Grupo Xcaret', width: 219 },
+    { file: 'xcaret', name: 'Grupo Xcaret' },
     { file: 'grupo-mexico', name: 'Grupo México' },
     { file: 'cfe', name: 'CFE' },
     { file: 'conagua', name: 'CONAGUA' },
@@ -17,13 +18,12 @@ const ROWS = [
   [
     { file: 'dreams', name: 'Dreams Resorts & Spas' },
     { file: 'atelier', name: 'Atelier Hoteles' },
-    { file: 'mayakoba', name: 'Mayakoba', width: 168 },
-    { file: 'finsa', name: 'FINSA', width: 217 },
+    { file: 'mayakoba', name: 'Mayakoba' },
+    { file: 'finsa', name: 'FINSA' },
     { file: 'bridgestone', name: 'Bridgestone' },
-    { file: 'refineria-dos-bocas', name: 'Refinería Olmeca Dos Bocas', width: 109 },
+    { file: 'grand-park-royal', name: 'Grand Park Royal' },
   ],
   [
-    { file: 'grand-park-royal', name: 'Grand Park Royal' },
     { file: 'catalonia', name: 'Catalonia Hotels & Resorts' },
     { file: 'secrets', name: 'Secrets Resorts & Spas' },
     { file: 'vitro', name: 'Vitro' },
@@ -44,9 +44,10 @@ export default function Clients() {
                 <img
                   src={logo(client.file)}
                   alt={client.name}
-                  width={client.width ?? 220}
-                  height={110}
+                  width="220"
+                  height="110"
                   loading="lazy"
+                  decoding="async"
                 />
               </li>
             ))}
