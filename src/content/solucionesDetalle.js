@@ -1,5 +1,4 @@
 import solucionHero from '@/assets/solucion/hero.png'; // la misma foto en todas las soluciones
-import queEsImage from '@/assets/home/solutions/telemetria.png'; // misma foto que en Figma
 import hydralogImage from '@/assets/solucion/telemetria/hydralog.png';
 import tuberiaPresion from '@/assets/solucion/medicion/tuberia-presion.png';
 import canalesAbiertos from '@/assets/solucion/medicion/canales-abiertos.png';
@@ -11,7 +10,8 @@ import pozos from '@/assets/solucion/medicion/pozos.png';
  * Cada sección es opcional: la página solo pinta las que existan.
  * Se pintan en este orden:
  * - hero: { title?, subtitle, image, imagePosition }
- * - about: { title, text, image, alt, reverse? }  → MediaText
+ * - about: { title, text, image?, alt?, reverse? } → MediaText; sin image usa la foto
+ *   de la solución en el carrusel del home (content/soluciones.js)
  * - locations: { title, subtitle, items[] }       → tarjetas "Dónde medimos"
  * - technologies: { title, subtitle, columns[], rows[] } → tabla
  * - indicators: { title, subtitle, items[{ unit, name, text }] }
@@ -25,8 +25,6 @@ import pozos from '@/assets/solucion/medicion/pozos.png';
  * - cta: { title }
  * Las soluciones sin entrada aquí usan el resumen y la foto del carrusel del home.
  */
-const ALT = 'Tuberías de presión instaladas en una ladera';
-
 export const SOLUCIONES_DETALLE = {
   medicion: {
     hero: {
@@ -37,8 +35,6 @@ export const SOLUCIONES_DETALLE = {
     about: {
       title: '¿Qué es la medición de flujo?',
       text: 'La medición de flujo determina el volumen de agua que pasa por una tubería o un canal en un periodo de tiempo. Un sistema bien seleccionado e instalado le permite conocer con precisión cuánta agua extrae, usa o descarga, cumplir con los requisitos de la CONAGUA y detectar a tiempo fugas o fallas en su operación.',
-      image: queEsImage,
-      alt: ALT,
     },
     locations: {
       title: 'Dónde medimos',
@@ -113,8 +109,6 @@ export const SOLUCIONES_DETALLE = {
     about: {
       title: '¿Qué es el monitoreo de eficiencia?',
       text: 'Nuestro sistema reúne en una sola interfaz la información hidráulica y eléctrica de cada unidad de generación. Al relacionar el caudal y la caída hidráulica con la potencia generada, permite evaluar en tiempo real la eficiencia de la turbina y del generador, y cuánta agua se requiere para producir cada kilowatt-hora.',
-      image: queEsImage,
-      alt: ALT,
     },
     indicators: {
       title: 'Indicadores que calculamos',
@@ -219,8 +213,6 @@ export const SOLUCIONES_DETALLE = {
     about: {
       title: '¿Qué es la telemetría?',
       text: 'La telemetría permite enviar de forma automática y remota las lecturas de sus equipos de medición, sin necesidad de ir a campo. Una unidad terminal remota (UTR) recopila los datos del medidor y los transmite a la nube, donde quedan disponibles para su consulta, el envío de reportes y la detección oportuna de fallas o desconexiones.',
-      image: queEsImage,
-      alt: ALT,
     },
     dataFlow: {
       title: '¿Cómo viajan sus datos?',
@@ -305,8 +297,6 @@ export const SOLUCIONES_DETALLE = {
     about: {
       title: 'UTR53, la unidad electrónica para la NMX-AA-179-SCFI-2018',
       text: 'La UTR53 de Endress+Hauser es la unidad electrónica que pide el Apéndice Normativo J de la norma. Se comunica con sus medidores de flujo, presión diferencial o nivel, guarda los registros de flujo y volumen en el formato de la norma y los envía todos los días al servidor de la CONAGUA a través de la unidad de telemetría.',
-      image: queEsImage,
-      alt: ALT,
     },
     specs: {
       title: 'Características de la UTR53',
@@ -384,8 +374,6 @@ export const SOLUCIONES_DETALLE = {
     about: {
       title: '¿Por qué instrumentar una PTAR?',
       text: 'Una planta de tratamiento funciona bien solo si su proceso se mantiene dentro de rango. Medir en línea el caudal, el nivel y la calidad del agua en cada etapa permite ajustar a tiempo la aireación y la dosificación de químicos, reducir el consumo de energía y demostrar que su descarga cumple con la NOM-001-SEMARNAT-2021.',
-      image: queEsImage,
-      alt: ALT,
       reverse: true,
     },
     process: {

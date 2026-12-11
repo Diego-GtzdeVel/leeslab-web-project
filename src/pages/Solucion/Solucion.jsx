@@ -54,8 +54,8 @@ export default function Solucion() {
         <MediaText
           title={detalle.about.title}
           text={detalle.about.text}
-          image={detalle.about.image}
-          alt={detalle.about.alt}
+          image={detalle.about.image ?? home?.image}
+          alt={detalle.about.alt ?? home?.alt}
           reverse={detalle.about.reverse}
         />
       )}
