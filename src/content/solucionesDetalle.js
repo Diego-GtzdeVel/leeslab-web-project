@@ -1,4 +1,16 @@
 import solucionHero from '@/assets/solucion/hero.png'; // la misma foto en todas las soluciones
+import pantallaMonitoreo from '@/assets/solucion/hidroelectricas/monitoreo.webp';
+import pantallaTendencias from '@/assets/solucion/hidroelectricas/tendencias.webp';
+import pantallaSinoptico from '@/assets/solucion/hidroelectricas/sinoptico.png';
+import pantallaCurvas from '@/assets/solucion/hidroelectricas/curvas-eficiencia.webp';
+import pantallaReportes from '@/assets/solucion/hidroelectricas/reportes.png';
+import pantallaConfiguracion from '@/assets/solucion/hidroelectricas/configuracion.webp';
+import equipoPromag from '@/assets/solucion/equipos/promag.jpg';
+import equipoProsonic from '@/assets/solucion/equipos/prosonic-flow.jpg';
+import equipoMicropilot from '@/assets/solucion/equipos/micropilot.jpg';
+import equipoCerabar from '@/assets/solucion/equipos/cerabar-deltabar.jpg';
+import equipoLiquiline from '@/assets/solucion/equipos/liquiline.jpg';
+import equipoRia452 from '@/assets/solucion/equipos/ria452.jpg';
 import hydralogImage from '@/assets/solucion/telemetria/hydralog.png';
 import tuberiaPresion from '@/assets/solucion/medicion/tuberia-presion.png';
 import canalesAbiertos from '@/assets/solucion/medicion/canales-abiertos.png';
@@ -152,30 +164,41 @@ export const SOLUCIONES_DETALLE = {
       subtitle:
         'Una interfaz de supervisión para consultar la operación de cada unidad desde un solo lugar.',
       variant: 'plain',
-      // Sin capturas todavía: en Figma son recuadros grises
       items: [
         {
           name: 'Monitoreo principal',
+          image: pantallaMonitoreo,
+          alt: 'Pantalla de variables calculadas y medidas, con la comparación entre unidades',
           text: 'Variables medidas e indicadores calculados de la unidad, con una comparación de variables críticas entre unidades.',
         },
         {
           name: 'Tendencias en tiempo real',
+          image: pantallaTendencias,
+          alt: 'Gráfica de tendencia de la potencia del generador',
           text: 'Siga la evolución de potencias, eficiencias, niveles y caudal, con ejes configurables y cursores.',
         },
         {
           name: 'Sinóptico de turbina y generador',
+          image: pantallaSinoptico,
+          alt: 'Sinóptico de la turbina con sus variables de operación',
           text: 'Las variables se ubican junto a la entrada de agua, la turbina, el generador y la descarga.',
         },
         {
           name: 'Curvas de eficiencia',
+          image: pantallaCurvas,
+          alt: 'Gráfica de eficiencia de la turbina contra su potencia',
           text: 'Compare el punto de operación actual con las curvas para caídas máxima, nominal y mínima.',
         },
         {
           name: 'Reportes e históricos',
+          image: pantallaReportes,
+          alt: 'Pantalla de reportes con la gráfica de históricos',
           text: 'Consulte periodos anteriores y genere reportes, gráficas, tablas y el gasto de agua.',
         },
         {
           name: 'Configuración a la medida',
+          image: pantallaConfiguracion,
+          alt: 'Menú de configuración de señales y constantes de la unidad',
           text: 'Asignación de canales, comunicación Modbus TCP, escalas y coeficientes de cálculo de cada unidad.',
         },
       ],
@@ -334,30 +357,41 @@ export const SOLUCIONES_DETALLE = {
       subtitle:
         'Instrumentación de un fabricante líder a nivel mundial para cada punto de su sistema de agua.',
       variant: 'boxed',
-      // Sin fotos de producto todavía: en Figma son recuadros blancos
       items: [
         {
           name: 'Electromagnéticos Proline Promag',
+          image: equipoPromag,
+          alt: 'Medidor electromagnético Proline Promag con bridas',
           text: 'Medición de flujo en tuberías a presión, para agua cruda y potable, con verificación Heartbeat Technology sin retirar el equipo.',
         },
         {
           name: 'Ultrasónicos Proline Prosonic Flow',
+          image: equipoProsonic,
+          alt: 'Medidor ultrasónico Proline Prosonic Flow',
           text: 'Medidores clamp-on y de inserción para tuberías de gran diámetro, sin cortar la tubería ni detener la operación.',
         },
         {
           name: 'Nivel por radar Micropilot',
+          image: equipoMicropilot,
+          alt: 'Sensor de nivel por radar Micropilot',
           text: 'Medición de nivel sin contacto en canales abiertos y tanques. Con el FMR20, el caudal se calcula a partir del nivel.',
         },
         {
           name: 'Presión Cerabar y Deltabar',
+          image: equipoCerabar,
+          alt: 'Transmisor de presión Cerabar',
           text: 'Transmisores de presión y de presión diferencial para tuberías, cárcamos y turbinas.',
         },
         {
           name: 'Análisis Liquiline y Memosens',
+          image: equipoLiquiline,
+          alt: 'Transmisor de análisis Liquiline mostrando una lectura de pH',
           text: 'Medición de pH, conductividad, oxígeno disuelto, cloro, turbidez, amonio y nitrato en plantas de tratamiento.',
         },
         {
           name: 'Indicadores RIA452',
+          image: equipoRia452,
+          alt: 'Indicador de proceso RIA452',
           text: 'Indicadores de proceso que muestran y totalizan el caudal en sitio, con curvas de caudal contra nivel integradas.',
         },
       ],
@@ -368,12 +402,12 @@ export const SOLUCIONES_DETALLE = {
     hero: {
       title: 'Tratamiento de aguas residuales (PTAR)',
       subtitle:
-        'Instrumentamos su planta para medir y controlar el proceso de tratamiento en tiempo real y asegurar el cumplimiento normativo de su descarga.',
+        'Instrumentamos su planta para medir y controlar el proceso de tratamiento en tiempo real y asegurar el cumplimiento normativo.',
       image: solucionHero,
     },
     about: {
       title: '¿Por qué instrumentar una PTAR?',
-      text: 'Una planta de tratamiento funciona bien solo si su proceso se mantiene dentro de rango. Medir en línea el caudal, el nivel y la calidad del agua en cada etapa permite ajustar a tiempo la aireación y la dosificación de químicos, reducir el consumo de energía y demostrar que su descarga cumple con la NOM-001-SEMARNAT-2021.',
+      text: 'Una planta de tratamiento funciona bien solo si su proceso se mantiene dentro de rango. Medir en línea el caudal, el nivel, el oxígeno disuelto y la calidad del agua en cada etapa permite ajustar a tiempo la aireación y la dosificación de químicos, reducir el consumo de energía y demostrar que su operación cumple con la NOM-001-SEMARNAT-2021.',
       reverse: true,
     },
     process: {

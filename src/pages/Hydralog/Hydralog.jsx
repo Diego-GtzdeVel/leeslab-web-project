@@ -5,7 +5,7 @@ import Features from '@/sections/hydralog/Features/Features.jsx';
 import TryHydralog from '@/sections/hydralog/TryHydralog/TryHydralog.jsx';
 import { HYDRALOG_DEMO_URL } from '@/content/hydralog.js';
 
-import heroImage from '@/assets/hydralog/hero.png';
+import heroImage from '@/assets/hydralog/hero.jpg';
 import heroIcon from '@/assets/hero-icon.png'; // el mismo logo del hero del home
 import queEsImage from '@/assets/hydralog/que-es.png';
 
@@ -21,7 +21,7 @@ export default function Hydralog() {
         subtitle="Hydralog es la plataforma de monitoreo desarrollada por Lees Lab, donde concentra todos los puntos de medición de su empresa."
         cta={{ label: 'Solicitar demo', href: '/contacto', variant: 'blue' }}
         image={heroImage}
-        imagePosition="center bottom"
+        imagePosition="center 60%"
         icon={heroIcon}
       />
 
