@@ -8,9 +8,12 @@
   background-color: var(--white);
 }
 
+/* Mismo tamaño que las fotos de MediaText (550 × 500), centrada junto al texto */
 .psi__image {
-  flex: 1;
+  flex: 0 1 550px;
+  align-self: center;
   min-width: 0;
+  height: 500px;
   object-fit: cover;
 }
 
