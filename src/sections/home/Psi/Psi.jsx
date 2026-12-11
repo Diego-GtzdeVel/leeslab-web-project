@@ -1,5 +1,5 @@
 import Link from '@/components/Link/Link.jsx';
-import psiImage from '@/assets/psi-image.png';
+import psiImage from '@/assets/psi-image.jpg';
 import './Psi.css';
 
 const STANDARDS = [

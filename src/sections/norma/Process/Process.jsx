@@ -1,6 +1,6 @@
 import Tooltip from '@/components/Tooltip/Tooltip.jsx';
 import { PROCESO_PASOS } from '@/content/norma.js';
-import procesoImage from '@/assets/norma/proceso.png';
+import procesoImage from '@/assets/norma/proceso.jpg';
 import './Process.css';
 
 export default function Process({ steps = PROCESO_PASOS }) {

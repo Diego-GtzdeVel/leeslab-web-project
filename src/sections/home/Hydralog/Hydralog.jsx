@@ -1,5 +1,5 @@
 import Button from '@/components/Button/Button.jsx';
-import hydralogImage from '@/assets/hydralog-image.png';
+import hydralogImage from '@/assets/hydralog-image.jpg';
 import appStoreBadge from '@/assets/badge-appstore.svg';
 import googlePlayBadge from '@/assets/badge-googleplay.svg';
 import './Hydralog.css';

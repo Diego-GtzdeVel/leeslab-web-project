@@ -1,3 +1,5 @@
+import Seo from '@/components/Seo/Seo.jsx';
+import { PAGE_DESCRIPTIONS } from '@/content/site.js';
 import Hero from '@/sections/shared/Hero/Hero.jsx';
 import Insight from '@/sections/shared/Insight/Insight.jsx';
 import Solutions from '@/sections/home/Solutions/Solutions.jsx';
@@ -11,6 +13,7 @@ import { HERO_HOME_IMAGES } from '@/content/hero.js';
 export default function Home() {
   return (
     <main className="home">
+      <Seo description={PAGE_DESCRIPTIONS.home} />
       <Hero images={HERO_HOME_IMAGES} />
       <Insight />
       <Solutions />

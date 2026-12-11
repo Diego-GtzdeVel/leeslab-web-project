@@ -59,6 +59,7 @@ export default function StaticHero({
             src={image}
             alt=""
             aria-hidden="true"
+            fetchPriority="high"
             style={{ objectPosition: imagePosition }}
           />
           {icon && <img className="static-hero__icon" src={icon} alt="" aria-hidden="true" />}

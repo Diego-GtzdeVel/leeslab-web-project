@@ -2,6 +2,7 @@ import Button from '@/components/Button/Button.jsx';
 import Link from '@/components/Link/Link.jsx';
 import logo from '@/assets/logo-lees-lab.png';
 import spacer from '@/assets/footer-spacer.svg';
+import { SOCIAL } from '@/content/site.js';
 import './Footer.css';
 
 const NAV_LINKS = [
@@ -12,8 +13,8 @@ const NAV_LINKS = [
 ];
 
 const SOCIAL_LINKS = [
-  { label: 'Facebook', href: '#' },
-  { label: 'LinkedIn', href: '#' },
+  { label: 'Facebook', href: SOCIAL.facebook },
+  { label: 'LinkedIn', href: SOCIAL.linkedin },
   { label: 'WhatsApp', href: '#' },
   { label: 'Contacto', href: '/contacto' },
 ];

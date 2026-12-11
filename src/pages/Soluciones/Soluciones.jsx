@@ -1,17 +1,19 @@
+import Seo from '@/components/Seo/Seo.jsx';
+import { PAGE_DESCRIPTIONS } from '@/content/site.js';
 import StaticHero from '@/sections/shared/StaticHero/StaticHero.jsx';
 import MediaText from '@/sections/shared/MediaText/MediaText.jsx';
 import SolutionsList from '@/sections/soluciones/SolutionsList/SolutionsList.jsx';
 import Cta from '@/sections/shared/CTA/Cta.jsx';
 
-import heroImage from '@/assets/soluciones/hero.png';
+import heroImage from '@/assets/soluciones/hero.jpg';
 import heroIcon from '@/assets/hero-icon.png';
-import workImage from '@/assets/soluciones/nuestro-trabajo.png';
+import workImage from '@/assets/soluciones/nuestro-trabajo.jpg';
 
 // El Nav y el Footer los pone el Layout
 export default function Soluciones() {
   return (
     <main className="soluciones">
-      <title>Soluciones | Lees Lab</title>
+      <Seo title="Soluciones" description={PAGE_DESCRIPTIONS.soluciones} />
 
       <StaticHero
         title="Servicios completos para la gestión del agua"

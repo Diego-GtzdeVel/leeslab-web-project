@@ -1,3 +1,5 @@
+import Seo from '@/components/Seo/Seo.jsx';
+import { PAGE_DESCRIPTIONS } from '@/content/site.js';
 import StaticHero from '@/sections/shared/StaticHero/StaticHero.jsx';
 import MediaText from '@/sections/shared/MediaText/MediaText.jsx';
 import Cta from '@/sections/shared/CTA/Cta.jsx';
@@ -9,16 +11,16 @@ import Button from '@/components/Button/Button.jsx';
 import Link from '@/components/Link/Link.jsx';
 import { NORMA_PDF_URL } from '@/content/norma.js';
 
-import heroImage from '@/assets/norma/hero.png';
+import heroImage from '@/assets/norma/hero.jpg';
 import heroIcon from '@/assets/hero-icon.png'; // el mismo logo del hero del home
-import queEsImage from '@/assets/norma/que-es.png';
-import participacionImage from '@/assets/norma/participacion.png';
+import queEsImage from '@/assets/norma/que-es.jpg';
+import participacionImage from '@/assets/norma/participacion.jpg';
 
 // El Nav y el Footer los pone el Layout
 export default function Norma() {
   return (
     <main className="norma">
-      <title>Norma NMX-AA-179 | Lees Lab</title>
+      <Seo title="Norma NMX-AA-179" description={PAGE_DESCRIPTIONS.norma} />
 
       <StaticHero
         title="Norma NMX-AA-179"

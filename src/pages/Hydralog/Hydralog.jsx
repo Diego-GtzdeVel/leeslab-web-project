@@ -1,3 +1,5 @@
+import Seo from '@/components/Seo/Seo.jsx';
+import { PAGE_DESCRIPTIONS } from '@/content/site.js';
 import StaticHero from '@/sections/shared/StaticHero/StaticHero.jsx';
 import MediaText from '@/sections/shared/MediaText/MediaText.jsx';
 import Cta from '@/sections/shared/CTA/Cta.jsx';
@@ -13,7 +15,7 @@ import queEsImage from '@/assets/hydralog/que-es.png';
 export default function Hydralog() {
   return (
     <main className="hydralog-page">
-      <title>Hydralog | Lees Lab</title>
+      <Seo title="Hydralog" description={PAGE_DESCRIPTIONS.hydralog} />
 
       <StaticHero
         variant="hydralog"

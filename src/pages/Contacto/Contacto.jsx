@@ -1,3 +1,5 @@
+import Seo from '@/components/Seo/Seo.jsx';
+import { PAGE_DESCRIPTIONS } from '@/content/site.js';
 import StaticHero from '@/sections/shared/StaticHero/StaticHero.jsx';
 import ContactForm from '@/sections/contacto/ContactForm/ContactForm.jsx';
 
@@ -5,7 +7,7 @@ import ContactForm from '@/sections/contacto/ContactForm/ContactForm.jsx';
 export default function Contacto() {
   return (
     <main className="contacto">
-      <title>Contacto | Lees Lab</title>
+      <Seo title="Contacto" description={PAGE_DESCRIPTIONS.contacto} />
 
       <StaticHero
         variant="stacked"

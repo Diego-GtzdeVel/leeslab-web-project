@@ -1,5 +1,5 @@
 import Button from '@/components/Button/Button.jsx';
-import ctaImage from '@/assets/cta-image.png';
+import ctaImage from '@/assets/cta-image.jpg';
 import './Cta.css';
 
 /**

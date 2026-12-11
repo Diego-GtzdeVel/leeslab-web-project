@@ -1,9 +1,9 @@
 import solucionHero from '@/assets/solucion/hero.png'; // la misma foto en todas las soluciones
 import pantallaMonitoreo from '@/assets/solucion/hidroelectricas/monitoreo.webp';
 import pantallaTendencias from '@/assets/solucion/hidroelectricas/tendencias.webp';
-import pantallaSinoptico from '@/assets/solucion/hidroelectricas/sinoptico.png';
+import pantallaSinoptico from '@/assets/solucion/hidroelectricas/sinoptico.jpg';
 import pantallaCurvas from '@/assets/solucion/hidroelectricas/curvas-eficiencia.webp';
-import pantallaReportes from '@/assets/solucion/hidroelectricas/reportes.png';
+import pantallaReportes from '@/assets/solucion/hidroelectricas/reportes.jpg';
 import pantallaConfiguracion from '@/assets/solucion/hidroelectricas/configuracion.webp';
 import equipoPromag from '@/assets/solucion/equipos/promag.jpg';
 import equipoProsonic from '@/assets/solucion/equipos/prosonic-flow.jpg';
@@ -11,11 +11,11 @@ import equipoMicropilot from '@/assets/solucion/equipos/micropilot.jpg';
 import equipoCerabar from '@/assets/solucion/equipos/cerabar-deltabar.jpg';
 import equipoLiquiline from '@/assets/solucion/equipos/liquiline.jpg';
 import equipoRia452 from '@/assets/solucion/equipos/ria452.jpg';
-import hydralogImage from '@/assets/solucion/telemetria/hydralog.png';
-import tuberiaPresion from '@/assets/solucion/medicion/tuberia-presion.png';
-import canalesAbiertos from '@/assets/solucion/medicion/canales-abiertos.png';
-import grandesDiametros from '@/assets/solucion/medicion/grandes-diametros.png';
-import pozos from '@/assets/solucion/medicion/pozos.png';
+import hydralogImage from '@/assets/solucion/telemetria/hydralog.jpg';
+import tuberiaPresion from '@/assets/solucion/medicion/tuberia-presion.jpg';
+import canalesAbiertos from '@/assets/solucion/medicion/canales-abiertos.jpg';
+import grandesDiametros from '@/assets/solucion/medicion/grandes-diametros.jpg';
+import pozos from '@/assets/solucion/medicion/pozos.jpg';
 
 /**
  * Contenido de las páginas de detalle /soluciones/:slug.

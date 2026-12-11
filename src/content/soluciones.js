@@ -1,10 +1,10 @@
-import medicion from '@/assets/home/solutions/medicion.png';
-import hidroelectricas from '@/assets/home/solutions/hidroelectricas.png';
-import telemetria from '@/assets/home/solutions/telemetria.png';
-import equipos from '@/assets/home/solutions/equipos.png';
-import ptar from '@/assets/home/solutions/ptar.png';
-import bombeo from '@/assets/home/solutions/bombeo.png';
-import compuertas from '@/assets/home/solutions/compuertas.png';
+import medicion from '@/assets/home/solutions/medicion.jpg';
+import hidroelectricas from '@/assets/home/solutions/hidroelectricas.jpg';
+import telemetria from '@/assets/home/solutions/telemetria.jpg';
+import equipos from '@/assets/home/solutions/equipos.jpg';
+import ptar from '@/assets/home/solutions/ptar.jpg';
+import bombeo from '@/assets/home/solutions/bombeo.jpg';
+import compuertas from '@/assets/home/solutions/compuertas.jpg';
 
 /**
  * Contenido del carrusel de soluciones del home.

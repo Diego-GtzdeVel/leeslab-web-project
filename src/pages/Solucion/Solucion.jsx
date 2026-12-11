@@ -1,3 +1,4 @@
+import Seo from '@/components/Seo/Seo.jsx';
 import { useParams } from 'react-router-dom';
 import StaticHero from '@/sections/shared/StaticHero/StaticHero.jsx';
 import MediaText from '@/sections/shared/MediaText/MediaText.jsx';
@@ -38,7 +39,7 @@ export default function Solucion() {
 
   return (
     <main className="solucion">
-      <title>{`${solucion.title} | Lees Lab`}</title>
+      <Seo title={solucion.title} description={hero.subtitle ?? solucion.summary} />
 
       <StaticHero
         title={hero.title ?? solucion.title}

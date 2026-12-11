@@ -1,7 +1,7 @@
 import heroImage from '@/assets/hero-image.png';
-import ctaImage from '@/assets/cta-image.png';
-import hidroelectricas from '@/assets/home/solutions/hidroelectricas.png';
-import ptar from '@/assets/home/solutions/ptar.png';
+import ctaImage from '@/assets/cta-image.jpg';
+import hidroelectricas from '@/assets/home/solutions/hidroelectricas.jpg';
+import ptar from '@/assets/home/solutions/ptar.jpg';
 
 /**
  * Imágenes del slideshow del hero en home (decorativas, van detrás del ícono).

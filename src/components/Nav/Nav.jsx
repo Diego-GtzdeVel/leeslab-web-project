@@ -6,6 +6,7 @@ import logo from '@/assets/nav-logo.png';
 import divider from '@/assets/nav-divider.svg';
 import useHideOnScroll from '@/hooks/useHideOnScroll.js';
 import isInternalHref from '@/utils/isInternalHref.js';
+import { SOCIAL } from '@/content/site.js';
 import './Nav.css';
 
 const PRIMARY_LINKS = [
@@ -16,9 +17,9 @@ const PRIMARY_LINKS = [
 
 const SECONDARY_GROUPS = [
   [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/lees-lab/' },
-    { label: 'Facebook', href: 'https://www.facebook.com/share/19WsgDxwGt/?mibextid=wwXIfr' },
-    { label: 'Correo', href: 'mailto:contacto@leeslab.com.mx' },
+    { label: 'LinkedIn', href: SOCIAL.linkedin },
+    { label: 'Facebook', href: SOCIAL.facebook },
+    { label: 'Correo', href: SOCIAL.email },
   ],
   [
     { label: 'Contacto', href: '/contacto' },
