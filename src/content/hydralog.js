@@ -7,6 +7,11 @@ import iconAcceso from '@/assets/hydralog/icons/acceso.svg';
 
 export const HYDRALOG_DEMO_URL = 'https://hydralog.mx/logind.php';
 
+/** Descarga de la app móvil (botones de App Store y Google Play). */
+export const HYDRALOG_APP_STORE_URL = 'https://apps.apple.com/us/app/hydralog/id1352779136';
+export const HYDRALOG_GOOGLE_PLAY_URL =
+  'https://play.google.com/store/apps/details?id=com.hydratech.hydralog&hl=en';
+
 /** Tarjetas de "Funciones de Hydralog" (en el orden de Figma: 2 filas de 3). */
 export const FUNCIONES = [
   {

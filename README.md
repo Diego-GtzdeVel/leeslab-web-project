@@ -62,5 +62,5 @@ El sitio se publica en el servidor del cliente.
 
 - **Formulario de contacto:** el cliente lo procesará con PHP en su servidor. El envío se conecta en `handleSubmit` de `src/sections/contacto/ContactForm/ContactForm.jsx`.
 - **Aviso de Privacidad:** falta crear la página `/aviso-de-privacidad`.
-- **Enlaces pendientes:** número de WhatsApp y enlaces de App Store y Google Play.
+- **Enlaces pendientes:** número de WhatsApp.
 - **Dominio:** se usa `https://leeslab.com.mx` en `src/content/site.js`, `index.html`, `public/robots.txt` y `public/sitemap.xml`. Si cambia, hay que actualizarlo en esos cuatro archivos.

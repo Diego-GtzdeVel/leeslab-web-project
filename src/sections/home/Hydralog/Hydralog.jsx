@@ -1,4 +1,5 @@
 import Button from '@/components/Button/Button.jsx';
+import { HYDRALOG_APP_STORE_URL, HYDRALOG_GOOGLE_PLAY_URL } from '@/content/hydralog.js';
 import hydralogImage from '@/assets/hydralog-image.jpg';
 import appStoreBadge from '@/assets/badge-appstore.svg';
 import googlePlayBadge from '@/assets/badge-googleplay.svg';
@@ -22,11 +23,20 @@ export default function Hydralog() {
           alt="Hydralog en computadora de escritorio y en teléfono"
         />
         <div className="hydralog__links">
-          {/* TODO: poner las URLs reales de las tiendas */}
-          <a className="appstore" href="#" aria-label="Descargar en App Store">
+          <a
+            className="appstore"
+            href={HYDRALOG_APP_STORE_URL}
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Descargar en App Store"
+          >
             <img src={appStoreBadge} alt="Descargar en App Store" />
           </a>
-          <a className="googleplay" href="#" aria-label="Disponible en Google Play">
+          <a
+            className="googleplay"
+            href={HYDRALOG_GOOGLE_PLAY_URL}
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Disponible en Google Play"
+          >
             <img src={googlePlayBadge} alt="Disponible en Google Play" />
           </a>
         </div>
